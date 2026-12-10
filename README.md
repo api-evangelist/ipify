@@ -86,7 +86,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ipify Agentic Access](https://apis.io/agentic-access/ipify/ipify-agentic-access/)
+- [ipify Agentic Access](https://apis.io/agentic-access/ipify/ipify-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -133,6 +133,14 @@ Postman and Open Collection request collections.
 - [ipify IP Geolocation Account IP Address API](https://apis.io/collections/ipify/open-ipify-ip-address-api/)
 - [ipify Public IP Address API](https://apis.io/collections/ipify/open-ipify-ip-api/)
 
+#### Overlays (3)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [ipify Account Api Phrasing Overlay](https://apis.io/overlays/ipify/ipify-account-api-phrasing-overlay/)
+- [ipify Geolocation Api Phrasing Overlay](https://apis.io/overlays/ipify/ipify-geolocation-api-phrasing-overlay/)
+- [ipify Ip Address Api Phrasing Overlay](https://apis.io/overlays/ipify/ipify-ip-address-api-phrasing-overlay/)
+
 #### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
@@ -144,47 +152,51 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ipify Authentication](https://apis.io/security/ipify/ipify-authentication/)
-- [Ipify Domain Security](https://apis.io/security/ipify/ipify-domain-security/)
+- [ipify Authentication](https://apis.io/security/ipify/ipify-authentication/)
+- [ipify Domain Security](https://apis.io/security/ipify/ipify-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ipify Plans Pricing](https://apis.io/plans/ipify/ipify-plans-pricing/)
+- [ipify Plans Pricing](https://apis.io/plans/ipify/ipify-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ipify Rate Limits](https://apis.io/rate-limits/ipify/ipify-rate-limits/)
+- [ipify Rate Limits](https://apis.io/rate-limits/ipify/ipify-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ipify Finops](https://apis.io/finops/ipify/ipify-finops/)
+- [ipify Finops](https://apis.io/finops/ipify/ipify-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.ipify.org/)
+- [Blog](https://geo.ipify.org/blog)
+- [Terms of service](https://geo.ipify.org/terms-of-service)
+- [Privacy policy](https://geo.ipify.org/privacy-policy)
+- [GitHub](https://github.com/gregce)
 
 ## API Evangelist rating
 
-**Kin Score 31.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 78.6 |
-| Contract quality | 30.0 |
+| Discoverability | 71.4 |
+| Contract quality | 32.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 35.7 |
-| Access clarity | 18.4 |
+| Access clarity | 14.9 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 28.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -194,8 +206,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
-| OpenAPI Examples | partial |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -207,8 +219,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ipify/](https://apis.io/providers/ipify/).
 
